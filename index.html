@@ -105,8 +105,9 @@ document.getElementById('imageFile').addEventListener('change',function(){
  if(file){
  const img=document.getElementById('preview');
  img.src=URL.createObjectURL(file);
- img.style.display='block';
+  img.style.display='block';
  }
+});
 async function generate(){
  const prompt=document.getElementById('prompt').value.trim();
  const message=document.getElementById('message');
